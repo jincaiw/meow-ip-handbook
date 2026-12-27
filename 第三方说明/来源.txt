@@ -1,0 +1,25 @@
+﻿《喵兵 IP 手册》1.0
+项目署名  jason.wa
+
+本册及索引中的第三方材料
+
+字体
+手册内嵌经字重实例化、子集化和重命名的 Noto Sans SC 字体，沿用 SIL Open Font License 1.1。字体许可随附于本目录。手册的图文许可不改变字体许可。
+https://github.com/google/fonts/tree/main/ofl/notosanssc
+
+知识共享许可
+使用的协议是 Creative Commons Attribution-NonCommercial 4.0 International。
+标准地址  https://creativecommons.org/licenses/by-nc/4.0/
+简体中文摘要  https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hans
+简体中文法律文本  https://creativecommons.org/licenses/by-nc/4.0/legalcode.zh-hans
+随附 LICENSE.zh-Hans.html 保留官方简体中文法律正文及原有编号，添加离线排版、目录及来源链接，修正一处页内锚点。随附 LICENSE.txt 为官方英文纯文本，保持原样。
+https://creativecommons.org/licenses/by-nc/4.0/legalcode.txt
+
+CC 标识
+CC BY-NC 许可按钮用于标明许可，按 Creative Commons 官方标识规范使用，不代表该组织支持或认证本项目。相关商标、标识等权利保留给相应权利人。
+https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-nc.svg
+https://creativecommons.org/policies/
+
+制作说明
+图包收录《喵兵出击》游戏画面、角色设定、聊天表情、宣传图、《喵兵·鱼铃港小剧场》第 01 话《再送你一小段》海报与选定分镜等项目图像。部分美术使用生成式工具辅助制作。整理时统一了素材编号和 PNG 元数据。手册中部分画面为版式需要进行缩放和裁切。独立 PNG 保留对应图稿的原有尺寸和像素。图包不含可拆分图层、动画模型、录音或游戏源代码。
+各图的授权以许可人有权许可的部分为限。本册不对特定元素是否取得著作权保护、名称或图形商标是否可用、商业权利是否完备作出保证。

@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it as below."
+title: "喵兵 IP 手册"
+version: "1.0.0"
+date-released: "2026-12-27"
+license: "CC-BY-NC-4.0"
+authors:
+  - name: "jason.wa"
+repository-code: "https://github.com/jincaiw/meow-ip-handbook"
